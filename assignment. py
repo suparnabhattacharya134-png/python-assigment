@@ -1,0 +1,45 @@
+# 1. Temperature Converter
+
+def celsius_to_fahrenheit(celsius):
+    return (celsius * 9/5) + 32
+
+c = float(input("Enter temperature in Celsius: "))
+print("Temperature in Fahrenheit:", celsius_to_fahrenheit(c))
+
+
+# 2. Student Grade Calculator
+
+marks = float(input("Enter Marks: "))
+
+if marks >= 90:
+    grade = "A+"
+elif marks >= 80:
+    grade = "A"
+elif marks >= 70:
+    grade = "B"
+elif marks >= 60:
+    grade = "C"
+else:
+    grade = "F"
+
+print("Grade:", grade)
+
+
+# 3. Even/Odd and Prime Number Checker
+
+num = int(input("Enter a Number: "))
+
+if num % 2 == 0:
+    print("Even Number")
+else:
+    print("Odd Number")
+
+if num > 1:
+    for i in range(2, int(num**0.5) + 1):
+        if num % i == 0:
+            print("Not Prime Number")
+            break
+    else:
+        print("Prime Number")
+else:
+    print("Not Prime Number")
